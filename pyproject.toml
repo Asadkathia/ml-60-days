@@ -1,0 +1,13 @@
+[project]
+name = "ml-60-days"
+version = "0.1.0"
+description = "60-day, build-every-day journey from zero ML to training transformers from scratch."
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.3.0",
+    "jupyterlab>=4.5.8",
+    "matplotlib>=3.11.0",
+    "numpy>=2.4.6",
+    "pandas>=3.0.3",
+    "seaborn>=0.13.2",
+]
